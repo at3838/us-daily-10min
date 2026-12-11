@@ -1,437 +1,437 @@
 {
-  "date": "2026-12-10",
-  "weekday": "星期四",
-  "updated_at": "2026-12-10 23:03 UTC",
-  "headline": "標普 500 跌 2.91% 收 7,047 點，道指 跌 3.13%，納指 跌 3.03%；11 個板塊 0 個淨流入，原材料最強（+-111M），必需消費最弱（-711M）；觀察名單 25 隻 2 升 23 跌，AVGO最勁 +2.0%，NBIS最弱 -9.9%。",
-  "focus": "焦點：NBIS 跌 9.9%、SMR 跌 9.4%、SNDK 跌 8.6%、INTC 跌 7.4%。",
+  "date": "2026-12-11",
+  "weekday": "星期五",
+  "updated_at": "2026-12-11 23:03 UTC",
+  "headline": "標普 500 升 0.28% 收 7,066 點，道指 跌 0.31%，納指 升 1.09%；11 個板塊 7 個淨流入，能源最強（+1,535M），必需消費最弱（-447M）；觀察名單 25 隻 12 升 13 跌，AVGO最勁 +8.7%，CRWV最弱 -7.2%。",
+  "focus": "焦點：AVGO 升 8.7%、CRWV 跌 7.2%、MU 升 6.6%、NBIS 跌 6.6%。",
   "verdict": {
     "verdict": "偏空",
-    "reason": "標普企喺 50 日線（約 7,522 點）下面；200 日線（約 7,373 點）下面；VIX 26.2 升溫；觀察名單 4% 企喺 50 日線上面。",
-    "pullback": 9.9,
-    "ma50": 7521.7,
-    "ma200": 7373.3,
-    "weaken": "標普再失 200 日線（約 7,373 點）→ 環境判讀轉為偏空",
-    "steady": "標普收復 50 日線（約 7,522 點）→ 回落可視為告一段落"
+    "reason": "標普企喺 50 日線（約 7,510 點）下面；200 日線（約 7,374 點）下面；VIX 23.2 升溫；觀察名單 16% 企喺 50 日線上面。",
+    "pullback": 9.6,
+    "ma50": 7509.7,
+    "ma200": 7374.1,
+    "weaken": "標普再失 200 日線（約 7,374 點）→ 環境判讀轉為偏空",
+    "steady": "標普收復 50 日線（約 7,510 點）→ 回落可視為告一段落"
   },
   "market": {
     "indices": [
       {
         "name": "標普500",
-        "close": 7046.57,
-        "chg": -2.91
+        "close": 7066.17,
+        "chg": 0.28
       },
       {
         "name": "道瓊斯",
-        "close": 49148.59,
-        "chg": -3.13
+        "close": 48993.88,
+        "chg": -0.31
       },
       {
         "name": "納斯達克",
-        "close": 23334.34,
-        "chg": -3.03
+        "close": 23587.96,
+        "chg": 1.09
       }
     ],
     "vix": {
-      "close": 26.23,
-      "chg": 26.5
+      "close": 23.25,
+      "chg": -11.4
     },
     "macro": [
       {
         "name": "十年債息",
-        "value": 4.93,
-        "chg": -0.01,
+        "value": 4.88,
+        "chg": -0.05,
         "unit": "厘"
       },
       {
         "name": "油價",
-        "value": 81.37,
-        "chg": -0.78,
+        "value": 76.95,
+        "chg": -6.06,
         "unit": "%"
       },
       {
         "name": "黃金",
-        "value": 3705.4,
-        "chg": -2.54,
+        "value": 3753.4,
+        "chg": 0.2,
         "unit": "%"
       },
       {
         "name": "Bitcoin",
-        "value": 46960.43,
-        "chg": -6.86,
+        "value": 46859.39,
+        "chg": -0.04,
         "unit": "%"
       }
     ]
   },
   "breadth": {
-    "up": 2,
-    "down": 23,
-    "above50": 1,
+    "up": 12,
+    "down": 13,
+    "above50": 4,
     "total": 25
   },
   "sectors": [
     {
-      "name": "原材料",
-      "ticker": "XLB",
-      "flow_m": -111
-    },
-    {
-      "name": "工業",
-      "ticker": "XLI",
-      "flow_m": -136
-    },
-    {
-      "name": "房地產",
-      "ticker": "XLRE",
-      "flow_m": -144
-    },
-    {
-      "name": "通訊服務",
-      "ticker": "XLC",
-      "flow_m": -196
+      "name": "能源",
+      "ticker": "XLE",
+      "flow_m": 1535
     },
     {
       "name": "科技",
       "ticker": "XLK",
-      "flow_m": -216
+      "flow_m": 1403
     },
     {
       "name": "醫療保健",
       "ticker": "XLV",
-      "flow_m": -229
+      "flow_m": 800
+    },
+    {
+      "name": "工業",
+      "ticker": "XLI",
+      "flow_m": 457
+    },
+    {
+      "name": "原材料",
+      "ticker": "XLB",
+      "flow_m": 253
     },
     {
       "name": "金融",
       "ticker": "XLF",
-      "flow_m": -277
+      "flow_m": 93
+    },
+    {
+      "name": "通訊服務",
+      "ticker": "XLC",
+      "flow_m": 31
     },
     {
       "name": "非必需消費",
       "ticker": "XLY",
-      "flow_m": -378
+      "flow_m": -9
     },
     {
-      "name": "能源",
-      "ticker": "XLE",
-      "flow_m": -383
+      "name": "房地產",
+      "ticker": "XLRE",
+      "flow_m": -27
     },
     {
       "name": "公用事業",
       "ticker": "XLU",
-      "flow_m": -577
+      "flow_m": -112
     },
     {
       "name": "必需消費",
       "ticker": "XLP",
-      "flow_m": -711
+      "flow_m": -447
     }
   ],
   "watchlist": [
     {
       "symbol": "AVGO",
       "name": "Broadcom Inc.",
-      "price": 322.66,
-      "chg": 1.99,
+      "price": 350.8,
+      "chg": 8.72,
+      "above50": true,
+      "above200": false,
+      "rsi": 57.4
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology, Inc.",
+      "price": 756.75,
+      "chg": 6.62,
       "above50": false,
       "above200": false,
-      "rsi": 48.5
+      "rsi": 51.6
+    },
+    {
+      "symbol": "META",
+      "name": "Meta Platforms, Inc.",
+      "price": 687.34,
+      "chg": 5.85,
+      "above50": true,
+      "above200": true,
+      "rsi": 62.5
     },
     {
       "symbol": "SPCX",
       "name": "Space Exploration Technologies Corp.",
-      "price": 139.22,
-      "chg": 0.9,
-      "above50": false,
-      "above200": null,
-      "rsi": 51.7
-    },
-    {
-      "symbol": "AVAV",
-      "name": "AeroVironment, Inc.",
-      "price": 139.84,
-      "chg": -0.15,
+      "price": 144.76,
+      "chg": 3.98,
       "above50": true,
-      "above200": false,
-      "rsi": 67.4
+      "above200": null,
+      "rsi": 56.3
     },
     {
-      "symbol": "ONDS",
-      "name": "Ondas Inc.",
-      "price": 4.11,
-      "chg": -0.24,
+      "symbol": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "price": 420.28,
+      "chg": 3.15,
+      "above50": false,
+      "above200": false,
+      "rsi": 43.2
+    },
+    {
+      "symbol": "INTC",
+      "name": "Intel Corporation",
+      "price": 54.65,
+      "chg": 2.57,
+      "above50": false,
+      "above200": false,
+      "rsi": 40.7
+    },
+    {
+      "symbol": "TSM",
+      "name": "Taiwan Semiconductor Manufacturing Company Limited",
+      "price": 330.97,
+      "chg": 2.07,
       "above50": false,
       "above200": false,
       "rsi": 39.3
     },
     {
-      "symbol": "META",
-      "name": "Meta Platforms, Inc.",
-      "price": 649.34,
-      "chg": -0.28,
+      "symbol": "NVDA",
+      "name": "NVIDIA Corporation",
+      "price": 127.53,
+      "chg": 1.56,
       "above50": false,
-      "above200": true,
-      "rsi": 54.0
+      "above200": false,
+      "rsi": 32.6
     },
     {
-      "symbol": "TSLA",
-      "name": "Tesla, Inc.",
-      "price": 347.87,
-      "chg": -0.33,
+      "symbol": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "price": 252.39,
+      "chg": 1.0,
+      "above50": false,
+      "above200": true,
+      "rsi": 46.7
+    },
+    {
+      "symbol": "SOFI",
+      "name": "SoFi Technologies, Inc.",
+      "price": 12.74,
+      "chg": 0.71,
       "above50": false,
       "above200": false,
       "rsi": 38.1
     },
     {
-      "symbol": "RKLB",
-      "name": "Rocket Lab Corporation",
-      "price": 56.67,
-      "chg": -2.39,
+      "symbol": "TSLA",
+      "name": "Tesla, Inc.",
+      "price": 349.17,
+      "chg": 0.37,
       "above50": false,
       "above200": false,
-      "rsi": 51.1
-    },
-    {
-      "symbol": "AMZN",
-      "name": "Amazon.com, Inc.",
-      "price": 249.89,
-      "chg": -2.97,
-      "above50": false,
-      "above200": true,
-      "rsi": 44.5
-    },
-    {
-      "symbol": "AAPL",
-      "name": "Apple Inc.",
-      "price": 341.43,
-      "chg": -3.08,
-      "above50": false,
-      "above200": true,
-      "rsi": 42.8
-    },
-    {
-      "symbol": "MSFT",
-      "name": "Microsoft Corporation",
-      "price": 441.6,
-      "chg": -3.56,
-      "above50": false,
-      "above200": false,
-      "rsi": 32.2
-    },
-    {
-      "symbol": "GOOGL",
-      "name": "Alphabet Inc.",
-      "price": 271.98,
-      "chg": -3.74,
-      "above50": false,
-      "above200": false,
-      "rsi": 38.5
-    },
-    {
-      "symbol": "UNH",
-      "name": "UnitedHealth Group Incorporated",
-      "price": 346.02,
-      "chg": -3.8,
-      "above50": false,
-      "above200": false,
-      "rsi": 37.5
-    },
-    {
-      "symbol": "MU",
-      "name": "Micron Technology, Inc.",
-      "price": 709.77,
-      "chg": -3.97,
-      "above50": false,
-      "above200": false,
-      "rsi": 47.5
-    },
-    {
-      "symbol": "PLTR",
-      "name": "Palantir Technologies Inc.",
-      "price": 180.87,
-      "chg": -4.0,
-      "above50": false,
-      "above200": true,
-      "rsi": 54.2
-    },
-    {
-      "symbol": "TSM",
-      "name": "Taiwan Semiconductor Manufacturing Company Limited",
-      "price": 324.26,
-      "chg": -5.03,
-      "above50": false,
-      "above200": false,
-      "rsi": 36.9
-    },
-    {
-      "symbol": "SOFI",
-      "name": "SoFi Technologies, Inc.",
-      "price": 12.65,
-      "chg": -5.1,
-      "above50": false,
-      "above200": false,
-      "rsi": 37.0
-    },
-    {
-      "symbol": "NVDA",
-      "name": "NVIDIA Corporation",
-      "price": 125.57,
-      "chg": -5.46,
-      "above50": false,
-      "above200": false,
-      "rsi": 31.0
-    },
-    {
-      "symbol": "CRWV",
-      "name": "CoreWeave, Inc.",
-      "price": 43.93,
-      "chg": -6.41,
-      "above50": false,
-      "above200": false,
-      "rsi": 42.2
-    },
-    {
-      "symbol": "BE",
-      "name": "Bloom Energy Corporation",
-      "price": 180.31,
-      "chg": -6.86,
-      "above50": false,
-      "above200": false,
-      "rsi": 45.2
-    },
-    {
-      "symbol": "AMD",
-      "name": "Advanced Micro Devices, Inc.",
-      "price": 407.45,
-      "chg": -6.94,
-      "above50": false,
-      "above200": false,
-      "rsi": 41.1
-    },
-    {
-      "symbol": "ASTS",
-      "name": "AST SpaceMobile, Inc.",
-      "price": 24.93,
-      "chg": -7.39,
-      "above50": false,
-      "above200": false,
-      "rsi": 36.2
-    },
-    {
-      "symbol": "INTC",
-      "name": "Intel Corporation",
-      "price": 53.28,
-      "chg": -7.42,
-      "above50": false,
-      "above200": false,
-      "rsi": 38.7
+      "rsi": 38.6
     },
     {
       "symbol": "SNDK",
       "name": "Sandisk Corporation",
-      "price": 85.43,
-      "chg": -8.55,
+      "price": 85.59,
+      "chg": 0.19,
       "above50": false,
       "above200": false,
-      "rsi": 38.8
+      "rsi": 38.9
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Microsoft Corporation",
+      "price": 439.91,
+      "chg": -0.38,
+      "above50": false,
+      "above200": false,
+      "rsi": 31.8
+    },
+    {
+      "symbol": "PLTR",
+      "name": "Palantir Technologies Inc.",
+      "price": 179.83,
+      "chg": -0.57,
+      "above50": false,
+      "above200": true,
+      "rsi": 53.3
+    },
+    {
+      "symbol": "AAPL",
+      "name": "Apple Inc.",
+      "price": 338.65,
+      "chg": -0.81,
+      "above50": false,
+      "above200": true,
+      "rsi": 40.6
+    },
+    {
+      "symbol": "GOOGL",
+      "name": "Alphabet Inc.",
+      "price": 268.85,
+      "chg": -1.15,
+      "above50": false,
+      "above200": false,
+      "rsi": 37.1
+    },
+    {
+      "symbol": "UNH",
+      "name": "UnitedHealth Group Incorporated",
+      "price": 341.69,
+      "chg": -1.25,
+      "above50": false,
+      "above200": false,
+      "rsi": 35.7
     },
     {
       "symbol": "SMR",
       "name": "NuScale Power Corporation",
-      "price": 2.78,
-      "chg": -9.45,
+      "price": 2.74,
+      "chg": -1.44,
       "above50": false,
       "above200": false,
-      "rsi": 26.8
+      "rsi": 26.4
+    },
+    {
+      "symbol": "RKLB",
+      "name": "Rocket Lab Corporation",
+      "price": 55.84,
+      "chg": -1.46,
+      "above50": false,
+      "above200": false,
+      "rsi": 49.9
+    },
+    {
+      "symbol": "BE",
+      "name": "Bloom Energy Corporation",
+      "price": 175.94,
+      "chg": -2.42,
+      "above50": false,
+      "above200": false,
+      "rsi": 44.1
+    },
+    {
+      "symbol": "ONDS",
+      "name": "Ondas Inc.",
+      "price": 4.0,
+      "chg": -2.68,
+      "above50": false,
+      "above200": false,
+      "rsi": 37.7
+    },
+    {
+      "symbol": "AVAV",
+      "name": "AeroVironment, Inc.",
+      "price": 135.82,
+      "chg": -2.87,
+      "above50": true,
+      "above200": false,
+      "rsi": 64.2
+    },
+    {
+      "symbol": "ASTS",
+      "name": "AST SpaceMobile, Inc.",
+      "price": 23.91,
+      "chg": -4.09,
+      "above50": false,
+      "above200": false,
+      "rsi": 34.5
     },
     {
       "symbol": "NBIS",
       "name": "NBIS",
-      "price": 90.23,
-      "chg": -9.87,
+      "price": 84.29,
+      "chg": -6.58,
       "above50": false,
       "above200": false,
-      "rsi": 39.7
+      "rsi": 37.8
+    },
+    {
+      "symbol": "CRWV",
+      "name": "CoreWeave, Inc.",
+      "price": 40.75,
+      "chg": -7.24,
+      "above50": false,
+      "above200": false,
+      "rsi": 39.2
     }
   ],
   "blackbox": [
     {
       "rank": 1,
       "symbol": "VLO",
-      "composite": 1.41,
+      "composite": 1.33,
       "sector": "Energy",
-      "chg": 0.4,
+      "chg": -0.72,
       "price": 347.56
     },
     {
       "rank": 2,
       "symbol": "SNDK",
-      "composite": 1.37,
+      "composite": 1.32,
       "sector": "Information Technology",
-      "chg": 4.26,
+      "chg": null,
       "price": 93.42
     },
     {
       "rank": 3,
-      "symbol": "UDR",
-      "composite": 1.16,
-      "sector": "Real Estate",
-      "chg": -1.03,
-      "price": 36.45
+      "symbol": "TWLO",
+      "composite": 1.3,
+      "sector": "Information Technology",
+      "chg": -6.52,
+      "price": 169.13
     },
     {
       "rank": 4,
       "symbol": "BRK-B",
-      "composite": 1.15,
+      "composite": 1.2,
       "sector": "Financials",
-      "chg": null,
-      "price": 577.37
+      "chg": -1.39,
+      "price": 563.55
     },
     {
       "rank": 5,
-      "symbol": "CPT",
-      "composite": 1.1,
+      "symbol": "UDR",
+      "composite": 1.08,
       "sector": "Real Estate",
-      "chg": null,
-      "price": 98.05
+      "chg": -0.25,
+      "price": 36.45
     },
     {
       "rank": 6,
-      "symbol": "ERIE",
-      "composite": 1.05,
-      "sector": "Financials",
-      "chg": -0.34,
-      "price": 274.45
+      "symbol": "CPT",
+      "composite": 1.07,
+      "sector": "Real Estate",
+      "chg": -0.29,
+      "price": 96.64
     },
     {
       "rank": 7,
-      "symbol": "DOC",
-      "composite": 1.03,
-      "sector": "Real Estate",
-      "chg": 0.35,
-      "price": 20.2
+      "symbol": "ERIE",
+      "composite": 1.06,
+      "sector": "Financials",
+      "chg": -2.19,
+      "price": 268.43
     },
     {
       "rank": 8,
-      "symbol": "TWLO",
-      "composite": 1.02,
-      "sector": "Information Technology",
-      "chg": null,
-      "price": 184.47
+      "symbol": "DOC",
+      "composite": 1.0,
+      "sector": "Real Estate",
+      "chg": -2.38,
+      "price": 19.72
     },
     {
       "rank": 9,
-      "symbol": "SPG",
+      "symbol": "FIS",
       "composite": 1.0,
-      "sector": "Real Estate",
-      "chg": 0.37,
-      "price": 231.85
+      "sector": "Financials",
+      "chg": -5.59,
+      "price": 23.32
     },
     {
       "rank": 10,
       "symbol": "MPC",
       "composite": 0.98,
       "sector": "Energy",
-      "chg": 1.06,
-      "price": 365.9
+      "chg": -2.1,
+      "price": 358.23
     }
   ],
   "insider": {
@@ -450,34 +450,34 @@
       "time": "Wed, 09 Dec 2026 22:26:00 GMT"
     },
     {
-      "title": "Palantir Technologies Inc. (PLTR) Beats Stock Market Upswing: What Investors Need to Know - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOGt0Y1ZNUl9tOGY0bE9idFNtRGZUaGV3dG4xR3pscUVwRFpjOUpwNkpYUTAxSUMydlVwOXZZczVpUGdNVDNqTmZkcnZtVldMdHRYS1dyREN6VEtYZ3ZsZjFvRDBrVElDZ20wMVNwNXoyQy1oT0dObXpwbDRVNjRodlE3SnByQW5ma0ktTWc0anVCNTAwXy13MXFuYjNieFdhd0FnaldFaHZ3WVlQRUdneWNWT1U3TTQ?oc=5",
-      "source": "Nasdaq",
-      "time": "Wed, 09 Dec 2026 21:45:00 GMT"
+      "title": "Broadcom Tops Q4 Targets, Continues Quickening Growth Streak - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNG81UmJqeFZpeHViVExodlVXa1g5QlIzR1ZrYmZoUDVmTTJZNVZfTzczS1BEM0d2VVJPTmFqck9rVkFmSkdtS1RNaHh5cFVpZzFWTl9OUVBjLXlxVWpPUWlWMUJYTy1Id1l3SzJuaTc1a0M5bnRLNlYtTkZ0RGhIOXJ5cGZKNHgyamhGeUUzNA?oc=5",
+      "source": "Investor's Business Daily",
+      "time": "Wed, 09 Dec 2026 21:50:00 GMT"
     },
     {
-      "title": "CRWV Stock Quote Price and Forecast - CNN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iRXpHc0tvWFhYT0hwWElXV3lzT2Q5blVPMkdmdVBFZzlRTnRQVHgxT2pZODN6QXpVTEdDTFhtNXcyazduT09NWEhBWWE0UkNF?oc=5",
+      "title": "MSFT Stock Quote Price and Forecast - CNN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQX3dUSG5UYjhqVm1nRmNzS2pFY0VvMjFRVlQ0WWk0RzFlM2NQZ1lnR2M0b1JKOUlFRU1KZTllYnJfODBUd0RKQ0FzT2o2SmFJ?oc=5",
       "source": "CNN",
-      "time": "Wed, 09 Dec 2026 20:39:20 GMT"
+      "time": "Wed, 09 Dec 2026 21:45:06 GMT"
     },
     {
-      "title": "CME vs. SoFi Technologies: Which Stock Is a Better Buy for 2027? - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTEg4TTRxbm9JbzUtdlViMnhlWDRoWFV1V0h4QVFTenBvSThnTDFmMS1EdnJ2Z0RodHBHNjhMUmhRZFpEd3BDNnl3VjZ0b0FNTmduM2NfTVVEWVRBR0E3aS1xYTR3MkRfZjFrUmdadlNVVld3ZFpGNFVWQ1Fwby1KN3V6eFdrMW1YcjF0aw?oc=5",
-      "source": "Nasdaq",
-      "time": "Wed, 09 Dec 2026 20:20:00 GMT"
+      "title": "MU Stock Quote Price and Forecast - CNN",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE12OGhUSWtGTk9iWTJqbXhwZ2hpa25tNUxnRWlMam1RYkNBckpUdlVCMXgzY2ZDbG1HUkdxeFlUMWRkZ3ljR2xXUkdJb285UQ?oc=5",
+      "source": "CNN",
+      "time": "Wed, 09 Dec 2026 21:15:20 GMT"
     },
     {
-      "title": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51M3YyYUhDNzU1Y2Rjb1RZakJNc2s1NWlnbHBYS1RWTTJyNnpzNUFiUEVJQmRoSElldkd0Z3Bva0s1UURoUFpJcDVxZnRJZXdDcGc?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "time": "Wed, 09 Dec 2026 19:39:50 GMT"
+      "title": "NVDA Stock Quote Price and Forecast - CNN",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5oakpQaVAtWVg3Rjh6M2FFaExEa1JVeThKN1FIX1p2OG1lWmVaVnhlU3Zsek42ZlRyd055aXc2dGNHa0NxV2RfU1I1dUoweXNi?oc=5",
+      "source": "CNN",
+      "time": "Wed, 09 Dec 2026 21:00:08 GMT"
     },
     {
-      "title": "NuScale Stock Drops To Near 3-Year Lows On Failing To Meet Conditions For Small Modular Reactor Project - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUV9YdHNSeWNvcGFHU21HN1BUbjVTYV9uRU80djF1bFhpTVZkS2FFS1hRV295aER4MlUtWUFfWktwdVFob3V5RmhScF9xcTR6SnFmaTBnTFFDa1haSGhPZ2laYXk3c3hOcDJESFptVjJ2WmVVekN1Q2lscVR5eUdYdV9hdXRtcTlTalcxc3ZDVTdTVHdlWEtFMmRSNDdBVU9YdUdnWmFHclJ6Q1gzVUQwUDRXSlk4bFBvQnlldEhpX0QtMzJURVJVUXJJVVlTVjJuTUxKVmh5TFZVQXZvTDdpUXA5RzZMbWtYdjNhMDdGMW9WRDBFWnRv?oc=5",
-      "source": "TradingView",
-      "time": "Wed, 09 Dec 2026 19:25:51 GMT"
+      "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027? - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQUo5czNOc2V4UUtHSDd2c2FoSE9kV1d1ZHNUVUVmWHBnYlZWZjRsbF9VNVdkaUY0V0VlMmtzSl9zcHZ3a1VxNDNsM0p0VGZ0QVhJVFdrNlpNWlEwOWRqNjB6enhTRnZoMXNkVS1RMnVTUTFMUFZXWnAtNHNpbGp4cDdBRDNuSkd4NzdVZ3B3cFZMMmlwM3ozNUpiYm55R25VMmo3VHE4ZGtJcVVwMkRN?oc=5",
+      "source": "The Motley Fool",
+      "time": "Wed, 09 Dec 2026 20:30:01 GMT"
     }
   ],
   "sources": "Yahoo Finance、SEC EDGAR、黑盒模型（space-6）、財報跟進",
