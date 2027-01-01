@@ -1,8 +1,8 @@
 {
   "date": "2026-12-31",
   "weekday": "星期四",
-  "updated_at": "2026-12-31 22:58 UTC",
-  "headline": "標普 500 跌 0.90% 收 7,266 點，道指 跌 0.88%，納指 跌 0.96%；11 個板塊 2 個淨流入，金融最強（+268M），能源最弱（-652M）；觀察名單 25 隻 4 升 21 跌，SPCX最勁 +0.9%，CRWV最弱 -4.2%。",
+  "updated_at": "2027-01-01 22:53 UTC",
+  "headline": "標普 500 跌 0.90% 收 7,266 點，道指 跌 0.88%，納指 跌 0.96%；11 個板塊 0 個淨流入，公用事業最強（+-35M），能源最弱（-196M）；觀察名單 25 隻 4 升 21 跌，SPCX最勁 +0.9%，CRWV最弱 -4.2%。",
   "focus": "",
   "verdict": {
     "verdict": "偏空",
@@ -44,8 +44,8 @@
       },
       {
         "name": "Bitcoin",
-        "value": 49582.0,
-        "chg": -0.71,
+        "value": 47561.88,
+        "chg": -3.57,
         "unit": "%"
       }
     ]
@@ -58,29 +58,29 @@
   },
   "sectors": [
     {
-      "name": "金融",
-      "ticker": "XLF",
-      "flow_m": 268
-    },
-    {
-      "name": "非必需消費",
-      "ticker": "XLY",
-      "flow_m": 94
-    },
-    {
       "name": "公用事業",
       "ticker": "XLU",
       "flow_m": -35
     },
     {
+      "name": "房地產",
+      "ticker": "XLRE",
+      "flow_m": -39
+    },
+    {
       "name": "必需消費",
       "ticker": "XLP",
-      "flow_m": -48
+      "flow_m": -47
+    },
+    {
+      "name": "非必需消費",
+      "ticker": "XLY",
+      "flow_m": -62
     },
     {
       "name": "原材料",
       "ticker": "XLB",
-      "flow_m": -77
+      "flow_m": -76
     },
     {
       "name": "通訊服務",
@@ -88,14 +88,14 @@
       "flow_m": -82
     },
     {
-      "name": "房地產",
-      "ticker": "XLRE",
-      "flow_m": -82
-    },
-    {
       "name": "醫療保健",
       "ticker": "XLV",
       "flow_m": -115
+    },
+    {
+      "name": "金融",
+      "ticker": "XLF",
+      "flow_m": -147
     },
     {
       "name": "科技",
@@ -110,7 +110,7 @@
     {
       "name": "能源",
       "ticker": "XLE",
-      "flow_m": -652
+      "flow_m": -196
     }
   ],
   "watchlist": [
@@ -344,88 +344,88 @@
     {
       "rank": 1,
       "symbol": "SNDK",
-      "composite": 2.05,
+      "composite": 2.08,
       "sector": "Information Technology",
-      "chg": -1.12,
-      "price": 85.55
+      "chg": -2.08,
+      "price": 83.77
     },
     {
       "rank": 2,
       "symbol": "MU",
-      "composite": 1.22,
+      "composite": 1.26,
       "sector": "Information Technology",
-      "chg": -1.98,
-      "price": 698.22
+      "chg": -2.61,
+      "price": 680.03
     },
     {
       "rank": 3,
       "symbol": "ERIE",
-      "composite": 1.1,
+      "composite": 1.03,
       "sector": "Financials",
-      "chg": -0.76,
-      "price": 252.87
+      "chg": -0.59,
+      "price": 251.39
     },
     {
       "rank": 4,
-      "symbol": "UDR",
+      "symbol": "SN",
       "composite": 1.03,
-      "sector": "Real Estate",
-      "chg": -1.67,
-      "price": 37.66
+      "sector": "Consumer Discretionary",
+      "chg": -1.89,
+      "price": 239.71
     },
     {
       "rank": 5,
-      "symbol": "VLO",
-      "composite": 1.02,
-      "sector": "Energy",
-      "chg": -0.68,
-      "price": 375.14
-    },
-    {
-      "rank": 6,
       "symbol": "BRK-B",
       "composite": 1.02,
       "sector": "Financials",
-      "chg": 0.08,
-      "price": 591.36
+      "chg": -0.74,
+      "price": 587.01
+    },
+    {
+      "rank": 6,
+      "symbol": "SPG",
+      "composite": 1.01,
+      "sector": "Real Estate",
+      "chg": -1.62,
+      "price": 218.4
     },
     {
       "rank": 7,
-      "symbol": "SPG",
-      "composite": 0.99,
+      "symbol": "UDR",
+      "composite": 1.0,
       "sector": "Real Estate",
-      "chg": -1.39,
-      "price": 221.99
+      "chg": -0.93,
+      "price": 37.31
     },
     {
       "rank": 8,
-      "symbol": "DOC",
-      "composite": 0.88,
-      "sector": "Real Estate",
-      "chg": -1.06,
-      "price": 20.55
+      "symbol": "VLO",
+      "composite": 0.98,
+      "sector": "Energy",
+      "chg": 0.91,
+      "price": 378.55
     },
     {
       "rank": 9,
-      "symbol": "SN",
-      "composite": 0.88,
-      "sector": "Consumer Discretionary",
-      "chg": -1.1,
-      "price": 244.33
+      "symbol": "DOC",
+      "composite": 0.95,
+      "sector": "Real Estate",
+      "chg": -2.29,
+      "price": 20.08
     },
     {
       "rank": 10,
       "symbol": "FOXA",
       "composite": 0.87,
       "sector": "Communication Services",
-      "chg": -0.09,
-      "price": 74.18
+      "chg": -0.85,
+      "price": 73.55
     }
   ],
   "insider": {
-    "total": 355,
-    "buys": 161,
-    "sells": 194,
+    "total": 266,
+    "buys": 119,
+    "sells": 147,
     "trades": [
       {
         "text": "Abu Dhabi Investment Authority 等（大股東）買入 AGL Private Credit I 1,633,797 股 @ $23.21，總值 $37.9M（披露 2026-12-30）",
@@ -441,10 +441,6 @@
       },
       {
         "text": "BAKER BROS. ADVISORS LP 等（董事）買入 KYMR 50,998 股 @ $152.82，總值 $7.8M（披露 2026-12-30）",
-        "buy": true
-      },
-      {
-        "text": "Ng Chen Lok（Chief Executive Officer）買入 SAGT 3,850,000 股 @ $1.5，總值 $5.8M（披露 2026-12-29）",
         "buy": true
       },
       {
@@ -474,6 +470,10 @@
       {
         "text": "GEORGE W WHITNEY（董事）買入 FUND 248,459 股 @ $8.54，總值 $2.1M（披露 2026-12-30）",
         "buy": true
+      },
+      {
+        "text": "RA CAPITAL MANAGEMENT, L.P. 等（董事）買入 BBTX 87,103 股 @ $14.79，總值 $1.3M（披露 2026-12-31）",
+        "buy": true
       }
     ]
   },
@@ -481,16 +481,10 @@
   "tomorrow": [],
   "news": [
     {
-      "title": "AeroVironment, Inc. (AVAV) Stock Forecasts - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQVN2WGJTUDBxenktaTdIV19mUDI2YTJSTno0SmVqTkxuM1JBdGNYWFR2bjdPVWpTemJEWjVaaGhkMUE2SFZpdGJnQU9mWHVDeE1EQ1JuVENSTDcweGdFbTNtTDFTb3UxaXdqNXNzRHdWUjFacjV1dnFKZmxpSHdSdkJLWlRhT3NWRkJiQ2cyWGVERWs?oc=5",
-      "source": "Yahoo! Finance Canada",
-      "time": "Wed, 30 Dec 2026 23:50:07 GMT"
-    },
-    {
       "title": "META_TITLE_QUOTE - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oRWFDOUk5RnFwTHd2QWxnZnYwNXZRTEtYaDRVUXZZVEJrSW5aWGdPZ1BwSFJtQ2RXWGY2OGJiTzU5MGZrbjZhUlNQdGZmUQ?oc=5",
       "source": "Yahoo Finance",
-      "time": "Wed, 30 Dec 2026 22:17:42 GMT"
+      "time": "Wed, 30 Dec 2026 22:05:52 GMT"
     },
     {
       "title": "Meta, IBD Stock Of The Day, Slips After AI Chief Disparages Humans - Investor's Business Daily",
@@ -499,22 +493,28 @@
       "time": "Wed, 30 Dec 2026 21:14:00 GMT"
     },
     {
-      "title": "Tesla (TSLA) Stock Price History, Returns by Year & Splits - CoinGlass",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zNm0yQ2luYlBZVkZYZDhHV1dibkltZ3BKVjV2djRwNHZCcUJwQlg1SHNDMFBDTFZ1QWU2SlEydjNVeVp2cnhCa285Yl9hZmtOeG4zNVdkSjQ?oc=5",
-      "source": "CoinGlass",
-      "time": "Wed, 30 Dec 2026 21:00:00 GMT"
+      "title": "Rocket Lab USA (RKLB) Stock Forecast & Price Prediction 2026–2030 - CoinCodex",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wUTk4emV5S0JRU2ZWb2FCR1JBMnBEYTVnRXBaUXFKV2pVTGdvcnFBTHZNVXVtS0ZwaFk2YWZsR0lOZFE3dXFRQTFIaWRzSmg5Wk5HX3l1VnVJc2YyZEVB?oc=5",
+      "source": "CoinCodex",
+      "time": "Wed, 30 Dec 2026 21:04:00 GMT"
     },
     {
-      "title": "SpaceX (SPCX) Stock Forum and Discussion - Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPZEd1NDJWSWRDblpVRTVYZjkwY2dOZWQ1UFZjTnlhTGg2UVFNdzhRMHB6R1haYVN3N0hhYUdYZVFpNTFBdVVxM0tLZWI0X0Jsa2dqLXAzMUhBWHpxdXRNS1ZoQWRhcGRVaTNHV3lxVmU3bXQ4dTI4T1BDR0FzcjYwZ2VodEhKZEVLMkNKTHNrYkU2V2JscWFvQUdEYlkwWks0Y1BJRkl2elhhYTVwMEVaYXNBT3NrTjZPOVhSTGNIT0dQN1VYYnQ2NnRVdUJ2RVppMmFNcG5DOEpvTERvd19zamNQRDItZW5uVjlDTU5wdEhFeGc4bUNuV2dJRVpnLTBqcDdRNVFxUnc2UFFKbGdwTm5zVDNNU0U3WWd6amVVZmlFakE1TGJsZXRNZVV4Y2N1RkExQ1otZG5QLU0xdjJLV2ZTZjhQNWZaZ3pjaGJZOUVuODdFVGRzUmprbzM?oc=5",
-      "source": "Moomoo",
-      "time": "Wed, 30 Dec 2026 21:00:00 GMT"
-    },
-    {
-      "title": "AeroVironment, Inc. (AVAV) Stock Forecasts - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNY0JJWDR6MkJlTC1HalJzWDNMUVI3R0pPV3BBemoxQ3RXdWhqNFV4R3hnUjg4X3FJcEV5NkZQQnpQRmJTc2N4VEl2OFdkcGVHSlVocEF6X2tKaEVONXJHRkszUkdVYXlLR3FhX1VpanZPYVpZeFd0NkdKdHZ4eFF4VlRDUkxtZ2E2N0Q2VGZOdmU?oc=5",
+      "title": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027. - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdTNMblBYV3U1Z2hhTFlGT3AyM0V4eGR1REJwSEdQRmZHZTZJQmNDTGNEcjVfWHhKT2szOUJDVnh3MlVuUVNxbzFlSjFVeS03UVdKOFh4NXRLbHB6VWVGUGE4T2pXYzJrTUdJM1pmV3ZNZDdwY0VFYVFDcFNjd2kxWHFDRm9CemZmRk9RVlNn?oc=5",
       "source": "Yahoo Finance",
-      "time": "Wed, 30 Dec 2026 20:52:02 GMT"
+      "time": "Wed, 30 Dec 2026 20:50:02 GMT"
+    },
+    {
+      "title": "Elon Musk Is Giving 2 Free SpaceX Shares to Millions of Kids. Here’s How Much It Dilutes SPCX Shareholders. - Barchart.com",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZWdlMTFpNTZMQjhBUUpUalliM2Fka05DbmlVaGFfZFZncGFfUjNYNU0yWWp2azJ1SmNiR0VSRzFhOTZOWkVzaEpDS1p6bHBZRjZZakw1U3lNbDFLQjVZTlBCQldCZGl0NmpqT0xDRE5wZDA4Q0JlaUdZSld5UFI2YWVSajNjMUROYS1sd3hOSC1NY1ppN2UtMzJ2TUtfZDczWklmVVhKd09IVmpBU0xvQ0d0RDlfczRfd3JEOTRYdzZjeXo2NHREUU9zNDNlR1loWVM3UXBURERfZ1pfY2I0YnV3?oc=5",
+      "source": "Barchart.com",
+      "time": "Wed, 30 Dec 2026 18:55:27 GMT"
+    },
+    {
+      "title": "INTC: Intel Corp Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9CbDhtRlNRUDBCSTNXcUpreE1Dd051ZmkwWURTLWxqVDdLejZJZjlrck5IZDhZVVV5UUtZbm1weXR4MUtTZlJPT3J3?oc=5",
+      "source": "Stocktwits",
+      "time": "Wed, 30 Dec 2026 17:51:57 GMT"
     }
   ],
   "sources": "Yahoo Finance、SEC EDGAR、黑盒模型（space-6）、財報跟進",
